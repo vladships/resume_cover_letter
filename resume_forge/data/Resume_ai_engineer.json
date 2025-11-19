@@ -1,0 +1,54 @@
+{
+  "role": "AI Engineer",
+  "personal_info": {
+    "name": "Your Name",
+    "headline": "AI/ML Engineer | Deep Learning | Production ML Systems",
+    "contact": {
+      "email": "your.email@example.com",
+      "phone": "(555) 123-4567"
+    },
+    "linkedin": "linkedin.com/in/yourprofile",
+    "github": "github.com/yourusername"
+  },
+  "summary": "Innovative AI/ML Engineer with expertise in developing and deploying production machine learning systems. Skilled in modern ML frameworks, cloud platforms, and MLOps practices. Passionate about building scalable AI solutions that deliver measurable business impact. Strong background in both research and production ML.",
+  "skills": {
+    "programming_languages": [
+      "Python"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Tech Company",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "description": "Developed and maintained software applications."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "school": "University Name",
+      "year": "2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Cover Letter",
+      "description": "**Your Personal Resume Factory** - Generate tailored resumes and cover letters for multiple career roles automatically.",
+      "technologies": [
+        "JSON",
+        "Python"
+      ],
+      "highlights": []
+    }
+  ],
+  "achievements": [
+    "Developed and deployed machine learning models for production systems",
+    "Implemented AI solutions using modern frameworks and cloud platforms",
+    "Optimized model performance and reduced inference latency",
+    "Built MLOps pipelines for automated model training and deployment",
+    "Collaborated with data scientists to productionize research models"
+  ],
+  "certifications": []
+}

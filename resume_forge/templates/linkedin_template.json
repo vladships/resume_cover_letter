@@ -1,0 +1,60 @@
+{
+  "name": "Your Full Name",
+  "headline": "Your Professional Headline | Key Skills | Industry Focus",
+  "summary": "Write a comprehensive professional summary here. Include your years of experience, key expertise areas, notable achievements, and what makes you unique in your field. This should be 3-5 sentences that give a strong overview of your professional background.",
+  "contact": {
+    "email": "your.email@example.com",
+    "phone": "(555) 123-4567"
+  },
+  "linkedin_url": "linkedin.com/in/yourprofile",
+  "github_url": "github.com/yourusername",
+  "skills": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "AWS",
+    "Docker",
+    "React",
+    "Data Analysis",
+    "Machine Learning",
+    "Project Management",
+    "Agile",
+    "Git",
+    "CI/CD",
+    "Communication",
+    "Leadership"
+  ],
+  "experience": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Tech Company Inc",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "description": "Lead development of key features and mentor junior developers. Built scalable microservices handling millions of requests daily."
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Previous Company",
+      "start_date": "Jun 2017",
+      "end_date": "Dec 2019",
+      "description": "Developed full-stack web applications using modern technologies. Collaborated with cross-functional teams to deliver high-quality software."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Computer Science",
+      "school": "University Name",
+      "year": "2017"
+    },
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "school": "University Name",
+      "year": "2015"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect - Professional",
+    "Certified Kubernetes Administrator (CKA)",
+    "Project Management Professional (PMP)"
+  ]
+}

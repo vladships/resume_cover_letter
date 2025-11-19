@@ -1,0 +1,54 @@
+{
+  "role": "Product",
+  "personal_info": {
+    "name": "Your Name",
+    "headline": "Product Manager | Data-Driven Product Development | User-Centric Design",
+    "contact": {
+      "email": "your.email@example.com",
+      "phone": "(555) 123-4567"
+    },
+    "linkedin": "linkedin.com/in/yourprofile",
+    "github": "github.com/yourusername"
+  },
+  "summary": "Data-driven Product Manager with a strong technical background and user-centric approach. Experienced in leading product development from concept to launch, conducting user research, and making strategic product decisions. Skilled at balancing user needs, business objectives, and technical constraints.",
+  "skills": {
+    "programming_languages": [
+      "Python"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Tech Company",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "description": "Developed and maintained software applications."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "school": "University Name",
+      "year": "2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Cover Letter",
+      "description": "**Your Personal Resume Factory** - Generate tailored resumes and cover letters for multiple career roles automatically.",
+      "technologies": [
+        "JSON",
+        "Python"
+      ],
+      "highlights": []
+    }
+  ],
+  "achievements": [
+    "Led product development from ideation through launch",
+    "Conducted user research and gathered feedback to inform product decisions",
+    "Prioritized product backlog based on business value and user impact",
+    "Collaborated with engineering and design teams to deliver features",
+    "Defined product metrics and analyzed data to measure success"
+  ],
+  "certifications": []
+}

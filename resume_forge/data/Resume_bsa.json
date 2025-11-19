@@ -1,0 +1,54 @@
+{
+  "role": "BSA",
+  "personal_info": {
+    "name": "Your Name",
+    "headline": "Business Systems Analyst | Data-Driven Solutions | Process Optimization",
+    "contact": {
+      "email": "your.email@example.com",
+      "phone": "(555) 123-4567"
+    },
+    "linkedin": "linkedin.com/in/yourprofile",
+    "github": "github.com/yourusername"
+  },
+  "summary": "Results-driven Business Systems Analyst with expertise in translating business requirements into technical solutions. Proven track record of analyzing complex business processes, designing data-driven solutions, and facilitating stakeholder collaboration. Strong technical background combined with business acumen to drive organizational efficiency and growth.",
+  "skills": {
+    "programming_languages": [
+      "Python"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Tech Company",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "description": "Developed and maintained software applications."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "school": "University Name",
+      "year": "2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Cover Letter",
+      "description": "**Your Personal Resume Factory** - Generate tailored resumes and cover letters for multiple career roles automatically.",
+      "technologies": [
+        "JSON",
+        "Python"
+      ],
+      "highlights": []
+    }
+  ],
+  "achievements": [
+    "Analyzed business requirements and translated them into technical specifications",
+    "Designed and implemented data-driven solutions to improve business processes",
+    "Collaborated with stakeholders to identify and prioritize system improvements",
+    "Created comprehensive documentation and process workflows",
+    "Facilitated cross-functional team collaboration to deliver projects on time"
+  ],
+  "certifications": []
+}

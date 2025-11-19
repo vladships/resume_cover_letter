@@ -1,0 +1,69 @@
+LinkedIn Data Template
+=====================
+Fill in your information below and save this file.
+Then run: python3 resume_forge.py path/to/this/file
+
+Basic Information
+-----------------
+Name: Your Full Name
+Headline: Your Professional Headline (e.g., Software Engineer | Data Scientist)
+Email: your.email@example.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/yourprofile
+GitHub: github.com/yourusername
+
+Summary/About
+-------------
+Summary: Write a brief professional summary about yourself (2-3 sentences).
+Include your experience, expertise, and what you're passionate about.
+
+Skills
+------
+Skills: Python, JavaScript, SQL, AWS, Docker, React, Data Analysis, Machine Learning,
+Project Management, Agile, Git, CI/CD, Communication, Leadership
+
+(Separate skills with commas. Include both technical and soft skills.)
+
+Experience
+----------
+You can add experience details in JSON format or leave blank to use defaults:
+
+[Optional - For more detailed experience, create a JSON file with this structure:]
+{
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Company Name",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "description": "Brief description of your role and responsibilities."
+    }
+  ]
+}
+
+Education
+---------
+You can add education details in JSON format or leave blank to use defaults:
+
+[Optional - For more detailed education, create a JSON file with this structure:]
+{
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "school": "University Name",
+      "year": "2019"
+    }
+  ]
+}
+
+Certifications
+--------------
+Certifications: AWS Certified Solutions Architect, PMP, Scrum Master
+
+(Separate certifications with commas, or leave blank if none.)
+
+---
+After filling this out, run:
+  python3 resume_forge.py resume_forge/templates/linkedin_template.txt
+
+Or create a JSON file for more detailed control.

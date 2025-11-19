@@ -1,0 +1,54 @@
+{
+  "role": "Data Engineer",
+  "personal_info": {
+    "name": "Your Name",
+    "headline": "Data Engineer | Big Data | Cloud Data Platforms | ETL/ELT",
+    "contact": {
+      "email": "your.email@example.com",
+      "phone": "(555) 123-4567"
+    },
+    "linkedin": "linkedin.com/in/yourprofile",
+    "github": "github.com/yourusername"
+  },
+  "summary": "Experienced Data Engineer specializing in building robust, scalable data pipelines and infrastructure. Expert in cloud data platforms, ETL/ELT processes, and data warehouse design. Proven ability to handle large-scale data processing and ensure data quality and governance. Strong focus on building reliable data systems.",
+  "skills": {
+    "programming_languages": [
+      "Python"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Tech Company",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "description": "Developed and maintained software applications."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "school": "University Name",
+      "year": "2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Cover Letter",
+      "description": "**Your Personal Resume Factory** - Generate tailored resumes and cover letters for multiple career roles automatically.",
+      "technologies": [
+        "JSON",
+        "Python"
+      ],
+      "highlights": []
+    }
+  ],
+  "achievements": [
+    "Designed and built scalable data pipelines processing large volumes of data",
+    "Implemented ETL processes using modern data engineering tools",
+    "Optimized database performance and query efficiency",
+    "Built data warehouse solutions for analytics and reporting",
+    "Ensured data quality and governance across the organization"
+  ],
+  "certifications": []
+}
